@@ -14,7 +14,7 @@ def verify(e):
 
     messages = [
         f"Your name is not on the list, please double-check if you are on the right university and campus. Thank you!",
-        f"Greetings, {full_name}! We welcome you in this university!"]
+        f"Greetings, {full_name}! We welcome you in this website!"]
     empty_messages = [
         messages[is_member],
         "Please enter both your first and last name."]
